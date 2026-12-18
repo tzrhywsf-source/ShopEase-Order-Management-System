@@ -1,0 +1,86 @@
+===== ShopEase Order Manager =====
+1. View products
+2. Create new order
+3. Add product to order
+4. Remove product from order
+5. View order details
+6. Pay for order
+7. Ship order
+8. Mark order as delivered
+9. Cancel order
+10. View all orders
+0. Exit
+Choose an option: 2
+Customer name: Sara Ahmed
+Order ORD-1001 created for Sara Ahmed. Status: PENDING
+
+Choose an option: 3
+Order ID: ORD-1001
+Product ID: P1
+Quantity: 2
+Added 2 x Wireless Mouse to ORD-1001. Now: quantity 2, line total 700.00
+
+Choose an option: 3
+Order ID: ORD-1001
+Product ID: P2
+Quantity: 5
+Added 5 x USB-C Cable to ORD-1001. Now: quantity 5, line total 540.00
+
+Choose an option: 6
+Order ID: ORD-1001
+Order total: 1240.00
+Choose method: 2
+Card holder name: Sara Ahmed
+Card number: 4111111111114242
+Available limit: 10000
+Payment successful with Card ending 4242.
+Order total: 1240.00 | Fee: 24.80 | Amount charged: 1264.80
+
+Choose an option: 7
+Order ID: ORD-1001
+Order ORD-1001 is now SHIPPED.
+
+Choose an option: 8
+Order ID: ORD-1001
+Order ORD-1001 is now DELIVERED.
+
+Choose an option: 2
+Customer name: Omar Khaled
+Order ORD-1002 created for Omar Khaled. Status: PENDING
+
+Choose an option: 3
+Order ID: ORD-1002
+Product ID: P4
+Quantity: 12
+Added 12 x Notebook A5 to ORD-1002. Now: quantity 12, line total 459.00
+
+Choose an option: 6
+Order ID: ORD-1002
+Order total: 459.00
+Choose method: 3
+Phone number: 01012345678
+Balance: 100
+Payment declined by Wallet 01012345678. Order ORD-1002 is still PENDING.
+
+Choose an option: 6
+Order ID: ORD-1002
+Order total: 459.00
+Choose method: 1
+Payment successful with Cash on Delivery.
+Order total: 459.00 | Fee: 25.00 | Amount charged: 484.00
+
+Choose an option: 9
+Order ID: ORD-1002
+Order ORD-1002 is now CANCELLED.
+Refund: 459.00 (the payment fee of 25.00 is not refunded)
+
+Choose an option: 2
+Customer name:
+Error: Customer name cannot be empty.
+
+Choose an option: 3
+Order ID: ORD-9999
+Error: Order not found: ORD-9999
+
+Choose an option: 0
+Goodbye!
